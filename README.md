@@ -4,7 +4,7 @@
 
 An end-to-end analysis of six years of Environment Agency storm overflow returns (84,443 records across 10 water and sewerage companies), built with Excel Power Query and PostgreSQL. Every stage was reconciled against the source files and the Environment Agency's published figures.
 
-![Excel company briefing](images/excel_briefing.png)
+![Excel company briefing](image excel_final.png)
 
 ---
 
